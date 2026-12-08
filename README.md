@@ -33,7 +33,7 @@ Adapted from Cupcake 2048, which was based on 2048 by Gabriele Cirulli.
 - Cupcake version: https://github.com/0x0800/2048-CUPCAKES
 - Original game: https://github.com/gabrielecirulli/2048
 
-Add the sources and creators of the Minecraft artwork and font here.
+Artworks from [Vault ccLeaf](https://ccvaults.com/) and [Minecraft Wiki](https://minecraft.wiki/), font from [dafont](https://www.dafont.com/minecraft.font).
 
 ## License
 
