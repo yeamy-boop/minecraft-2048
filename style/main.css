@@ -877,3 +877,13 @@ hr {
   margin-top: 40px;
   margin-right: 20px;
   text-align: right; }
+
+.legend-panel summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.legend-panel[open] summary {
+  margin-bottom: 15px;
+}
