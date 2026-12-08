@@ -141,6 +141,7 @@ GameManager.prototype.localizeElements = function () {
 GameManager.prototype.fillLegend = function () {
 
   var legend = document.getElementsByClassName("tile-legend");
+  legend[0].textContent = "";
   for (var i = 1; i <= 13; i++) {
     var exp = Math.pow(2, i);
     var row = document.createElement("div");
